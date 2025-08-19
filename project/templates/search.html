@@ -1,0 +1,36 @@
+<!-- /templates/search.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search for Players</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h2>Search for Players</h2>
+    </header>
+    <main>
+        <form action="{{ url_for('search') }}" method="post">
+            <label for="sport">Sport:</label>
+            <input type="text" id="sport" name="sport" required>
+
+            <label for="age_group">Age Group:</label>
+            <select id="age_group" name="age_group">
+                <option value="20-30">20-30</option>
+                <option value="30-40">30-40</option>
+            </select>
+
+            <label for="skill_level">Skill Level:</label>
+            <select id="skill_level" name="skill_level">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </main>
+</body>
+</html>

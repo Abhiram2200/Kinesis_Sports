@@ -1,0 +1,52 @@
+/* /static/style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #008080;
+    color: white;
+    padding: 1em;
+    text-align: center;
+    width: 100%;
+}
+
+h1, h2 {
+    margin: 0.5em 0;
+}
+
+.main {
+    margin-top: 2em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    width: 100%;
+    gap: 0.5em;
+}
+
+label, input, select {
+    font-size: 1em;
+}
+
+button, .btn {
+    padding: 0.5em;
+    font-size: 1em;
+    background-color: #008080;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 1em;
+}
+
+button:hover, .btn:hover {
+    background-color: #005959;
+}
